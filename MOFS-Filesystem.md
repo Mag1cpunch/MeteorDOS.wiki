@@ -1,7 +1,6 @@
 MOFS(MeteorOS Filesystem) is my OS's custom filesystem that is not bootable and it's created only for storage purposes and it features this aspects:
 * Superclusters - it's a pair of 8 normal clusters
 * Journaling - will be added soon
-* Dynamic cluster shifting - if directory's or file's cluster is filled with data and it needs to extend itself then if there's an used cluster infront of it's cluster then it will move this cluster away dynamically and will change offsets in corresponding directory entries
 
 Cons:
 * It works only on CosmosOS and not designed to run on another systems,
