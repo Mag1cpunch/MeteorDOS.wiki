@@ -6,7 +6,7 @@ Cons:
 * It works only on CosmosOS and not designed to run on another systems,
 * The filesystem is too complex to understand, it's possible to understand how it works but it's very hard and needs a lot of time,
 
-This is it's bootsector:
+This is it's storage information block:
 | Offset | Size in bytes | Field |
 | ------ |:-------------:| -----:|
 | 0 | 4 | OEM |
