@@ -11,10 +11,8 @@ This is it's storage information block:
 | ------ |:-------------:| -----:|
 | 0 | 4 | OEM |
 | 4 | 1 | Sectors per cluster |
-| 5 | 1 | Clusters per supercluster |
 | 6 | 8 | Total sectors |
 | 14 | 8 | Total clusters |
-| 22 | 8 | Total super clusters |
 | 30 | 8 | Root entries count |
 
 This is it's directory entries structure:
