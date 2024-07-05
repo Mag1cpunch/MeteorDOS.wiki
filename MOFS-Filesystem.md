@@ -26,6 +26,7 @@ This is it's directory entries structure:
 | 273 | 8 | Last modification date |
 | 281 | 8 | Last access date |
 | 289 | 8 | Metadata block offset |
+| 297 | 8 | Metadata block cluster |
 
 This is it's metadata block structure:
 | Offset | Size in bytes | Field |
@@ -33,13 +34,16 @@ This is it's metadata block structure:
 | 0 | 255 | Parent directory name |
 | 255 | 8 | Version |
 | 263 | 8 | Data block start offset |
-| 271 | 8 | Data block size |
-| 279 | 8 | Data block count |
-| 287 | 8 | Directory entry start offset |
-| 295 | 1 | Allocation type(0 - Small, 1 - Large) |
+| 271 | 8 | Data block cluster |
+| 279 | 8 | Data block size |
+| 287 | 8 | Data block count |
+| 295 | 8 | Directory entry start offset |
+| 303 | 8 | Directory entry cluster |
+| 311 | 1 | Allocation type(0 - Small, 1 - Large) |
 
 This is it's data block structure:
 | Offset | Size in bytes | Field |
 | ------ |:-------------:| -----:|
 | 0 | 8 | Metadata start offset |
-| 8 | Depends on data size and clusters allocated for data but ends at data block validation signature | Data |
+| 8 | 8 | Metadata cluster |
+| 16 | Depends on data size and clusters allocated for data but ends at data block validation signature | Data |
