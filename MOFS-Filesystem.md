@@ -33,13 +33,9 @@ Cons:
 | ------ |:-------------:| -----:|
 | 0 | 255 | Parent directory name |
 | 255 | 8 | Version |
-| 263 | 8 | Data block start offset |
-| 271 | 8 | Data block cluster |
-| 279 | 8 | Data block size |
-| 287 | 8 | Data block count |
-| 295 | 8 | Directory entry start offset |
-| 303 | 8 | Directory entry cluster |
-| 311 | 1 | Allocation type(0 - Small, 1 - Large) |
+| 263 | 8 | Data block cluster |
+| 271 | 8 | Data block count |
+| 279 | 8 | Directory entry sector |
 
 ### First Allocated Data Block:
 | Offset | Size in bytes | Field |
