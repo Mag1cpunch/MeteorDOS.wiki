@@ -53,5 +53,5 @@ Cons:
 ### Extended Data Block:
 | Offset | Size in bytes | Field |
 | ------ |:-------------:| -----:|
-| 0 | 4080 | Data |
-| 4080 | 8 | Next data block cluster |
+| 0 | 4088 | Data |
+| 4088 | 8 | Next data block cluster |
