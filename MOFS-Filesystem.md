@@ -6,7 +6,7 @@ Cons:
 * It works only on CosmosOS and not designed to run on another systems,
 * The filesystem is too complex to understand, it's possible to understand how it works but it's very hard and needs a lot of time,
 
-Storage Information Block:
+### Storage Information Block:
 | Offset | Size in bytes | Field |
 | ------ |:-------------:| -----:|
 | 0 | 4 | OEM |
@@ -15,7 +15,7 @@ Storage Information Block:
 | 14 | 8 | Total clusters |
 | 30 | 8 | Root entries count |
 
-Directory Entry:
+### Directory Entry:
 | Offset | Size in bytes | Field |
 | ------ |:-------------:| -----:|
 | 0 | 255 | Name |
@@ -28,7 +28,7 @@ Directory Entry:
 | 289 | 8 | Metadata block offset |
 | 297 | 8 | Metadata block cluster |
 
-Metadata Block:
+### Metadata Block:
 | Offset | Size in bytes | Field |
 | ------ |:-------------:| -----:|
 | 0 | 255 | Parent directory name |
@@ -41,7 +41,7 @@ Metadata Block:
 | 303 | 8 | Directory entry cluster |
 | 311 | 1 | Allocation type(0 - Small, 1 - Large) |
 
-First Allocated Data Block:
+### First Allocated Data Block:
 | Offset | Size in bytes | Field |
 | ------ |:-------------:| -----:|
 | 0 | 8 | Metadata start offset |
@@ -50,7 +50,7 @@ First Allocated Data Block:
 | 4080 | 8 | Data cluster |
 | 4088 | 8 | Data offset |
 
-Extended Data Block:
+### Extended Data Block:
 | Offset | Size in bytes | Field |
 | ------ |:-------------:| -----:|
 | 0 | 4080 | Data |
