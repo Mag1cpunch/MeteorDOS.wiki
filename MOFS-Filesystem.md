@@ -46,5 +46,6 @@ This is it's data block structure:
 | ------ |:-------------:| -----:|
 | 0 | 8 | Metadata start offset |
 | 8 | 8 | Metadata cluster |
-| 16 | Depends on data size and clusters allocated for data but ends at data block validation signature | Data |
-| 24 | 8 | Data cluster |
+| 16 | 4064 | Data |
+| 4080 | 8 | Data cluster |
+| 4088 | 8 | Data offset |
