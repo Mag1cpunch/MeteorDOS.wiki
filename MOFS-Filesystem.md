@@ -55,4 +55,3 @@ Cons:
 | ------ |:-------------:| -----:|
 | 0 | 4080 | Data |
 | 4080 | 8 | Next data block cluster |
-| 4088 | 8 | Next data block start offset |
