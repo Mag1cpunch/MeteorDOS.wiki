@@ -41,7 +41,7 @@ This is it's metadata block structure:
 | 303 | 8 | Directory entry cluster |
 | 311 | 1 | Allocation type(0 - Small, 1 - Large) |
 
-This is it's data block structure:
+This is it's first allocated data block structure:
 | Offset | Size in bytes | Field |
 | ------ |:-------------:| -----:|
 | 0 | 8 | Metadata start offset |
