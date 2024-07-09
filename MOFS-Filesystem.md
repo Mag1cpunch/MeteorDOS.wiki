@@ -17,7 +17,7 @@ Cons:
 | 38 | 1 | Media descriptor |
 | 39 | 482 | Reserved bytes |
 
-Also about media desciptor: 0 - Hard Drive, 1 - Removable CD, 2 - Other Removable Storage Device, 3 - Unknown
+Also about media descriptor: 0 - Hard Drive, 1 - Removable CD, 2 - Other Removable Storage Device, 3 - Unknown
 
 ### Directory Entry:
 | Offset | Size in bytes | Field |
