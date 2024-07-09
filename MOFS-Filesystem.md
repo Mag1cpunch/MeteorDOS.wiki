@@ -15,6 +15,7 @@ Cons:
 | 14 | 8 | Total clusters |
 | 30 | 8 | Root entries count |
 | 38 | 1 | Media descriptor |
+| 38 | 482 | Reserved bytes |
 
 Also about media desciptor: 0 - Hard Drive, 1 - Removable CD, 2 - Other Removable Storage Device
 
