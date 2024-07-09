@@ -23,31 +23,31 @@ Cons:
 | 255 | 1 | Type |
 | 256 | 8 | Size |
 | 264 | 1 | Permissions |
-| 265 | 8 | Creation date |
-| 273 | 8 | Last modification date |
-| 281 | 8 | Last access date |
-| 289 | 8 | Metadata block offset |
-| 297 | 8 | Metadata block cluster |
+| 273 | 8 | Metadata block sector |
 
 ### Metadata Block:
 | Offset | Size in bytes | Field |
 | ------ |:-------------:| -----:|
 | 0 | 255 | Parent directory name |
 | 255 | 8 | Version |
-| 263 | 8 | Data block cluster |
-| 271 | 8 | Data block count |
-| 279 | 8 | Directory entry sector |
+| 263 | 8 | Creation date |
+| 271 | 8 | Last modification date |
+| 279 | 8 | Last access date |
+| 287 | 8 | Data block cluster |
+| 295 | 8 | Data block count |
+| 303 | 8 | Directory entry sector |
 
 ### First Allocated Data Block:
 | Offset | Size in bytes | Field |
 | ------ |:-------------:| -----:|
-| 0 | 8 | Metadata start offset |
-| 8 | 8 | Metadata cluster |
+| 0 | 8 | Id |
+| 8 | 8 | Metadata sector |
 | 16 | 4072 | Data |
 | 4088 | 8 | Next data block cluster |
 
 ### Extended Data Block:
 | Offset | Size in bytes | Field |
 | ------ |:-------------:| -----:|
-| 0 | 4088 | Data |
+| 0 | 8 | OriginId |
+| 8 | 4080 | Data |
 | 4088 | 8 | Next data block cluster |
