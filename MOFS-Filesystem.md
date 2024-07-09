@@ -14,6 +14,7 @@ Cons:
 | 6 | 8 | Total sectors |
 | 14 | 8 | Total clusters |
 | 30 | 8 | Root entries count |
+| 38 | 1 | Media descriptor |
 
 ### Directory Entry:
 | Offset | Size in bytes | Field |
