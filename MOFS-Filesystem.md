@@ -16,6 +16,8 @@ Cons:
 | 30 | 8 | Root entries count |
 | 38 | 1 | Media descriptor |
 
+Also about media desciptor: 0 - Hard Drive, 1 - Removable CD, 2 - Other Removable Storage Device
+
 ### Directory Entry:
 | Offset | Size in bytes | Field |
 | ------ |:-------------:| -----:|
