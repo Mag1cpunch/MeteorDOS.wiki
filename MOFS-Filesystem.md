@@ -1,6 +1,4 @@
-MOFS(MeteorOS Filesystem) is my OS's custom filesystem that is not bootable and it's created only for storage purposes and it features this aspects:
-* Superclusters - it's a pair of 8 normal clusters
-* Journaling - will be added soon
+MOFS(MeteorOS Filesystem) is my OS's custom filesystem that is not bootable and it's created only for storage purposes.
 
 Cons:
 * It works only on CosmosOS and not designed to run on another systems,
